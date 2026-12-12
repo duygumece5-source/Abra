@@ -1,0 +1,30 @@
+{
+    "birlesim": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "birlesim_suresi": 0.0,
+    "kesisim": [
+        4,
+        5
+    ],
+    "kesisim_suresi": 0.0,
+    "fark_A_B": [
+        1,
+        2,
+        3
+    ],
+    "fark_A_B_suresi": 0.0,
+    "fark_B_A": [
+        8,
+        6,
+        7
+    ],
+    "fark_B_A_suresi": 0.0
+}
