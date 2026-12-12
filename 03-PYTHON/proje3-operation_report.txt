@@ -1,0 +1,9 @@
+Toplam Kelime: 7
+En Sık Kelime: allah
+Cümle Sayısı: 0
+Ortalama Uzunluk: 4.71
+Aranan: sana (1 kez)
+Değiştirilen Sayısı: 0
+Analiz Süresi: 0.0
+Arama Süresi: 0.0
+Değiştirme Süresi: 0
