@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -60.6, "left": 425.2, "attrs": {} },
+    { "type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 462.9,
+      "left": 289,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 353.2,
+      "left": 403.2,
+      "attrs": { "hornColor": "purple" }
+    },
+    { "type": "wokwi-logic-analyzer", "id": "logic1", "top": 413.15, "left": 28.8, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 198.4,
+      "left": 380,
+      "attrs": { "pins": "i2c" }
+    }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "lcd1:VCC", "bb1:1t.a", "red", [ "h-9.6", "v-239.9" ] ],
+    [ "pot1:VCC", "bb1:1t.c", "red", [ "v-9.6", "h-8.8", "v-422.4" ] ],
+    [ "servo1:GND", "bb1:30t.e", "black", [ "h364.8", "v-384" ] ],
+    [ "lcd1:GND", "bb1:30t.d", "black", [ "h0", "v-76.8", "h441.6", "v-124.8" ] ],
+    [ "logic1:GND", "nucleo:GND.4", "black", [ "h-38.4", "v-278.4" ] ],
+    [ "logic1:D0", "nucleo:PA2", "green", [ "h-28.8", "v-124.8" ] ],
+    [ "bb1:30t.a", "nucleo:GND.9", "black", [ "v0", "h76.8", "v163.2", "h-470.4" ] ],
+    [ "pot1:SIG", "nucleo:A0", "magenta", [ "v-124.8", "h-268.4", "v-67.2" ] ],
+    [ "lcd1:SDA", "nucleo:D14", "blue", [ "h-105.6", "v0.2" ] ],
+    [ "lcd1:SCL", "nucleo:D15", "cyan", [ "h-86.4", "v-134.1" ] ],
+    [ "servo1:V+", "nucleo:5V.2", "red", [ "h-278.4", "v-95.9", "h-38.4" ] ],
+    [ "servo1:PWM", "nucleo:D9", "green", [ "h-124.8", "v-134.2" ] ],
+    [ "nucleo:5V.2", "bb1:tp.1", "red", [ "h-58.13", "v-219.97", "h432", "v-19.2" ] ],
+    [ "nucleo:GND.2", "bb1:tn.1", "black", [ "h-10.58", "v-181.57" ] ],
+    [ "pot1:GND", "bb1:tn.25", "black", [ "v-19.2", "h441.6", "v-489.6", "h-48" ] ],
+    [ "bb1:tp.2", "bb1:1t.d", "red", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
